@@ -80,7 +80,7 @@ public class MySqlConnector implements Connector {
                     "Exception:" +
                     " {}", e.getMessage());
         }
-        return null;
+        return connection;
     }
 
     public void freeConnection() {

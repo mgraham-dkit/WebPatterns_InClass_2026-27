@@ -1,4 +1,4 @@
-package WebPatterns_InClass;
+package week11_spring_rest_application;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
