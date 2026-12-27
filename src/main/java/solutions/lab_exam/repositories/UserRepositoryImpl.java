@@ -22,6 +22,7 @@ public class UserRepositoryImpl implements UserRepository{
             throw new IllegalArgumentException("User ID must be >= 0");
         }
 
+        LOG.info("Checking admin status for {}", userId);
         return userDao.isAdmin(userId);
     }
 }
