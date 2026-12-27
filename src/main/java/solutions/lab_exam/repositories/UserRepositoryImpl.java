@@ -18,6 +18,10 @@ public class UserRepositoryImpl implements UserRepository{
 
     @Override
     public boolean checkUserPermissions(int userId) {
-        return false;
+        if(userId < 0){
+            throw new IllegalArgumentException("User ID must be >= 0");
+        }
+
+        return userDao.isAdmin(userId);
     }
 }
