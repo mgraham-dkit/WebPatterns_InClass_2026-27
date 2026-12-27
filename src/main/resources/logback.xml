@@ -1,4 +1,5 @@
 <configuration>
+    <!-- exception inclusion accomplished through %ex in format string -->
     <property name="LOG_PATTERN"
               value="%d{HH:mm:ss.SSS} %-5level %logger{36} -- %msg%n%ex{short}"/>
     <property name="LOG_DIR" value="logs"/>
@@ -19,7 +20,7 @@
         </encoder>
     </appender>
 
-    <root level="warn">
+    <root level="info">
         <appender-ref ref="Console"/>
         <appender-ref ref="File"/>
     </root>
